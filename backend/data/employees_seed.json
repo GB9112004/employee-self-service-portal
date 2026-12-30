@@ -1,0 +1,26 @@
+[
+  {
+    "employee_code": "EMP001",
+    "full_name": "Karthik Subramanian",
+    "email": "karthik.s@example.com",
+    "department": "Engineering",
+    "reporting_manager_name": "Meera Nair",
+    "reporting_manager_email": "meera.nair@example.com"
+  },
+  {
+    "employee_code": "EMP002",
+    "full_name": "Divya Krishnan",
+    "email": "divya.k@example.com",
+    "department": "Product",
+    "reporting_manager_name": "Arvind Menon",
+    "reporting_manager_email": "arvind.menon@example.com"
+  },
+  {
+    "employee_code": "EMP003",
+    "full_name": "Rohan Verma",
+    "email": "rohan.v@example.com",
+    "department": "IT Support",
+    "reporting_manager_name": "Meera Nair",
+    "reporting_manager_email": "meera.nair@example.com"
+  }
+]
