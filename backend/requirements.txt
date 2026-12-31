@@ -8,4 +8,6 @@ httpx
 google-genai
 pypdf
 chromadb
+psycopg[binary]
+
 
