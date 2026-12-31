@@ -19,13 +19,15 @@ Base.metadata.create_all(bind=engine)
 
 app = FastAPI(title="Employee Self-Service Portal API")
 
-# Allow React frontend to call this API locally
-raw_origins = os.getenv(
-    "ALLOWED_ORIGINS",
-    "http://localhost:5173,http://127.0.0.1:5173",
+# Allow React frontend to call this API locally and on Render
+default_origins = (
+    "http://localhost:5173,"
+    "http://127.0.0.1:5173,"
+    "https://employee-self-service-portal-yucm.onrender.com"
 )
+raw_origins = os.getenv("ALLOWED_ORIGINS", default_origins)
 allowed_origins = [
-    origin.strip() for origin in raw_origins.split(",") if origin.strip()
+    origin.strip().rstrip("/") for origin in raw_origins.split(",") if origin.strip()
 ]
 
 app.add_middleware(
